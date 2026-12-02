@@ -1,0 +1,23 @@
+# Terraform downloaded providers
+**/.terraform/*
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Saved execution plans
+*.tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Potentially sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Environment files
+.env
+.env.*
+
+*.vscode/*
