@@ -213,4 +213,4 @@ The next phase will focus on Infrastructure as Code, Terraform state, resource l
 - [x] Understand
 - [x] Implement
 - [x] Verify
-- [ ] Document and commit to Git
+- [x] Document and commit to Git
